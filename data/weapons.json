@@ -1,0 +1,862 @@
+[
+    {
+        "name": "Катана",
+        "type": "Катана",
+        "weight": 7,
+        "basePrice": 1131,
+        "damage": {
+            "dice": 1,
+            "sides": 6
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 2
+            }
+        ],
+        "bonuses": {
+            "attack": 3,
+            "defense": -5,
+            "humanDB": 10,
+            "robotDB": -40
+        },
+        "quality": 1
+    },
+    {
+        "name": "Катана без цубы",
+        "type": "Катана",
+        "weight": 7,
+        "basePrice": 1240,
+        "damage": {
+            "dice": 1,
+            "sides": 6
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 2
+            }
+        ],
+        "bonuses": {
+            "attack": 4,
+            "defense": -4,
+            "humanDB": 10,
+            "robotDB": -40
+        },
+        "quality": 1
+    },
+    {
+        "name": "Нодати",
+        "type": "Катана",
+        "weight": 16,
+        "basePrice": 2850,
+        "damage": {
+            "dice": 1,
+            "sides": 10
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 4
+            }
+        ],
+        "bonuses": {
+            "attack": 5,
+            "defense": -10,
+            "humanDB": 20,
+            "robotDB": -50
+        },
+        "quality": 1
+    },
+    {
+        "name": "Вакидзаси",
+        "type": "Катана",
+        "weight": 5,
+        "basePrice": 980,
+        "damage": {
+            "dice": 1,
+            "sides": 4
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 1
+            }
+        ],
+        "bonuses": {
+            "attack": 2,
+            "defense": -2,
+            "humanDB": 10,
+            "robotDB": -30
+        },
+        "quality": 1
+    },
+    {
+        "name": "Клинок ниндзя",
+        "type": "Катана",
+        "weight": 6,
+        "basePrice": 1500,
+        "damage": {
+            "dice": 1,
+            "sides": 6
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 2
+            }
+        ],
+        "bonuses": {
+            "attack": 5,
+            "defense": -3,
+            "humanDB": 15,
+            "robotDB": -40
+        },
+        "quality": 1
+    },
+    {
+        "name": "Топпер",
+        "type": "Катана",
+        "weight": 16,
+        "basePrice": 3500,
+        "damage": {
+            "dice": 1,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 4
+            }
+        ],
+        "bonuses": {
+            "attack": 6,
+            "defense": -6,
+            "humanDB": 20,
+            "robotDB": -50
+        },
+        "quality": 1
+    },
+    {
+        "name": "Кольцевая сабля",
+        "type": "Сабля",
+        "weight": 12,
+        "basePrice": 1800,
+        "damage": {
+            "dice": 1,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 4
+            }
+        ],
+        "bonuses": {
+            "attack": 2,
+            "defense": 4,
+            "humanDB": 10,
+            "robotDB": -20
+        },
+        "quality": 1
+    },
+    {
+        "name": "Дырявая сабля",
+        "type": "Сабля",
+        "weight": 12,
+        "basePrice": 1600,
+        "damage": {
+            "dice": 1,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 4
+            }
+        ],
+        "bonuses": {
+            "attack": 3,
+            "defense": 3,
+            "humanDB": 10,
+            "robotDB": -20
+        },
+        "quality": 1
+    },
+    {
+        "name": "Чужеземная сабля",
+        "type": "Сабля",
+        "weight": 12,
+        "basePrice": 2200,
+        "damage": {
+            "dice": 1,
+            "sides": 10
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 5
+            }
+        ],
+        "bonuses": {
+            "attack": 4,
+            "defense": 2,
+            "humanDB": 15,
+            "robotDB": -25
+        },
+        "quality": 1
+    },
+    {
+        "name": "Пустынная сабля",
+        "type": "Сабля",
+        "weight": 12,
+        "basePrice": 1900,
+        "damage": {
+            "dice": 1,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 4
+            }
+        ],
+        "bonuses": {
+            "attack": 3,
+            "defense": 4,
+            "humanDB": 10,
+            "robotDB": -15
+        },
+        "quality": 1
+    },
+    {
+        "name": "Конский секач",
+        "type": "Сабля",
+        "weight": 14,
+        "basePrice": 2500,
+        "damage": {
+            "dice": 1,
+            "sides": 12
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 6
+            }
+        ],
+        "bonuses": {
+            "attack": 4,
+            "defense": 2,
+            "robotDB": -20,
+            "animalDB": 20
+        },
+        "quality": 1
+    },
+    {
+        "name": "Длинный меч",
+        "type": "Сабля",
+        "weight": 14,
+        "basePrice": 3000,
+        "damage": {
+            "dice": 1,
+            "sides": 10
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 6
+            }
+        ],
+        "bonuses": {
+            "attack": 5,
+            "defense": 2,
+            "humanDB": 15,
+            "robotDB": -25
+        },
+        "quality": 1
+    },
+    {
+        "name": "Малый секач",
+        "type": "Рубака",
+        "weight": 7,
+        "basePrice": 1400,
+        "damage": {
+            "dice": 1,
+            "sides": 6
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 4
+            }
+        ],
+        "bonuses": {
+            "attack": 1,
+            "defense": -2,
+            "robotDB": 20,
+            "animalDB": -10
+        },
+        "quality": 1
+    },
+    {
+        "name": "Нож мясника",
+        "type": "Рубака",
+        "weight": 14,
+        "basePrice": 1800,
+        "damage": {
+            "dice": 1,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 6
+            }
+        ],
+        "bonuses": {
+            "attack": 2,
+            "defense": -4,
+            "humanDB": 30,
+            "robotDB": 14,
+            "animalDB": -10
+        },
+        "quality": 1
+    },
+    {
+        "name": "Лунный секач",
+        "type": "Рубака",
+        "weight": 18,
+        "basePrice": 2200,
+        "damage": {
+            "dice": 1,
+            "sides": 10
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 8
+            }
+        ],
+        "bonuses": {
+            "attack": 3,
+            "defense": -5,
+            "robotDB": 20,
+            "animalDB": -10
+        },
+        "quality": 1
+    },
+    {
+        "name": "Боевой секач",
+        "type": "Рубака",
+        "weight": 16,
+        "basePrice": 2500,
+        "damage": {
+            "dice": 1,
+            "sides": 10
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 8
+            }
+        ],
+        "bonuses": {
+            "attack": 4,
+            "defense": -4,
+            "robotDB": 25,
+            "animalDB": -10
+        },
+        "quality": 1
+    },
+    {
+        "name": "Длинный секач",
+        "type": "Рубака",
+        "weight": 18,
+        "basePrice": 3200,
+        "damage": {
+            "dice": 2,
+            "sides": 6
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 10
+            }
+        ],
+        "bonuses": {
+            "attack": 5,
+            "defense": -6,
+            "robotDB": 20,
+            "animalDB": -10
+        },
+        "quality": 1
+    },
+    {
+        "name": "Крест паладина",
+        "type": "Рубака",
+        "weight": 20,
+        "basePrice": 5000,
+        "damage": {
+            "dice": 2,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 12
+            }
+        ],
+        "bonuses": {
+            "attack": 6,
+            "defense": -4,
+            "humanDB": -10,
+            "robotDB": 50,
+            "animalDB": -10
+        },
+        "quality": 1
+    },
+    {
+        "name": "Падающее солнце",
+        "type": "Тяжёлое оружие",
+        "weight": 20,
+        "basePrice": 6000,
+        "damage": {
+            "dice": 2,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 20
+            }
+        ],
+        "bonuses": {
+            "attack": 2,
+            "defense": -8,
+            "beastDB": 50
+        },
+        "quality": 1
+    },
+    {
+        "name": "Планка",
+        "type": "Тяжёлое оружие",
+        "weight": 20,
+        "basePrice": 4500,
+        "damage": {
+            "dice": 2,
+            "sides": 10
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 25
+            }
+        ],
+        "bonuses": {
+            "attack": 1,
+            "defense": -10
+        },
+        "quality": 1
+    },
+    {
+        "name": "Осколочный топор",
+        "type": "Тяжёлое оружие",
+        "weight": 20,
+        "basePrice": 8000,
+        "damage": {
+            "dice": 3,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 30
+            }
+        ],
+        "bonuses": {
+            "defense": -15
+        },
+        "quality": 1
+    },
+    {
+        "name": "Железная дубина",
+        "type": "Дробящее",
+        "weight": 7,
+        "basePrice": 800,
+        "damage": {
+            "dice": 1,
+            "sides": 6
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 2
+            }
+        ],
+        "bonuses": {
+            "defense": 2,
+            "animalDB": -10
+        },
+        "quality": 1
+    },
+    {
+        "name": "Железный прут",
+        "type": "Дробящее",
+        "weight": 7,
+        "basePrice": 600,
+        "damage": {
+            "dice": 1,
+            "sides": 4
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 2
+            }
+        ],
+        "bonuses": {
+            "defense": 2,
+            "animalDB": -10
+        },
+        "quality": 1
+    },
+    {
+        "name": "Дубина наёмника",
+        "type": "Дробящее",
+        "weight": 7,
+        "basePrice": 1200,
+        "damage": {
+            "dice": 1,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 3
+            }
+        ],
+        "bonuses": {
+            "attack": -2,
+            "defense": 2,
+            "robotDB": 20,
+            "animalDB": -10
+        },
+        "quality": 1
+    },
+    {
+        "name": "Шипастая дубина",
+        "type": "Дробящее",
+        "weight": 7,
+        "basePrice": 1500,
+        "damage": {
+            "dice": 1,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 3
+            }
+        ],
+        "bonuses": {
+            "attack": -2,
+            "humanDB": 10,
+            "animalDB": -10
+        },
+        "quality": 1
+    },
+    {
+        "name": "Дзиттэ",
+        "type": "Дробящее",
+        "weight": 7,
+        "basePrice": 1100,
+        "damage": {
+            "dice": 1,
+            "sides": 6
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 2
+            }
+        ],
+        "bonuses": {
+            "attack": 2,
+            "defense": 8
+        },
+        "quality": 1
+    },
+    {
+        "name": "Тяжёлое дзиттэ",
+        "type": "Дробящее",
+        "weight": 9,
+        "basePrice": 2400,
+        "damage": {
+            "dice": 1,
+            "sides": 10
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 6
+            }
+        ],
+        "bonuses": {
+            "defense": 8
+        },
+        "quality": 1
+    },
+    {
+        "name": "Посох",
+        "type": "Древковое",
+        "weight": 14,
+        "basePrice": 900,
+        "damage": {
+            "dice": 1,
+            "sides": 6
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 2
+            }
+        ],
+        "bonuses": {
+            "attack": 8,
+            "roomPenalty": -6
+        },
+        "quality": 1
+    },
+    {
+        "name": "Нагината",
+        "type": "Древковое",
+        "weight": 16,
+        "basePrice": 2800,
+        "damage": {
+            "dice": 1,
+            "sides": 10
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 6
+            }
+        ],
+        "bonuses": {
+            "attack": 6,
+            "animalDB": 50,
+            "roomPenalty": -8
+        },
+        "quality": 1
+    },
+    {
+        "name": "Древковое оружие",
+        "type": "Древковое",
+        "weight": 14,
+        "basePrice": 2200,
+        "damage": {
+            "dice": 1,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 5
+            }
+        ],
+        "bonuses": {
+            "attack": 6,
+            "animalDB": 50,
+            "roomPenalty": -8
+        },
+        "quality": 1
+    },
+    {
+        "name": "Тяжёлое древковое",
+        "type": "Древковое",
+        "weight": 18,
+        "basePrice": 3500,
+        "damage": {
+            "dice": 2,
+            "sides": 6
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 8
+            }
+        ],
+        "bonuses": {
+            "attack": 4,
+            "animalDB": 25,
+            "roomPenalty": -4
+        },
+        "quality": 1
+    },
+    {
+        "name": "Нагината-катана",
+        "type": "Древковое",
+        "weight": 16,
+        "basePrice": 3200,
+        "damage": {
+            "dice": 1,
+            "sides": 10
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 6
+            }
+        ],
+        "bonuses": {
+            "attack": 4,
+            "humanDB": 25,
+            "robotDB": -20,
+            "animalDB": 25,
+            "roomPenalty": -4
+        },
+        "quality": 1
+    },
+    {
+        "name": "Ломовой лук",
+        "type": "Арбалет",
+        "weight": 10,
+        "basePrice": 500,
+        "damage": {
+            "dice": 1,
+            "sides": 6
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Crossbows",
+                "value": 10
+            }
+        ],
+        "bonuses": {
+            "defense": -2
+        },
+        "quality": 1
+    },
+    {
+        "name": "Зубодёр",
+        "type": "Арбалет",
+        "weight": 10,
+        "basePrice": 1200,
+        "damage": {
+            "dice": 1,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Crossbows",
+                "value": 20
+            }
+        ],
+        "bonuses": {
+            "defense": -2
+        },
+        "quality": 1
+    },
+    {
+        "name": "Рейнджер",
+        "type": "Арбалет",
+        "weight": 10,
+        "basePrice": 2500,
+        "damage": {
+            "dice": 1,
+            "sides": 10
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Crossbows",
+                "value": 30
+            }
+        ],
+        "bonuses": {
+            "defense": -2
+        },
+        "quality": 1
+    },
+    {
+        "name": "Пружинный",
+        "type": "Арбалет",
+        "weight": 10,
+        "basePrice": 3000,
+        "damage": {
+            "dice": 1,
+            "sides": 12
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Crossbows",
+                "value": 40
+            }
+        ],
+        "bonuses": {
+            "defense": -4
+        },
+        "quality": 1
+    },
+    {
+        "name": "Орлиный крест",
+        "type": "Арбалет",
+        "weight": 12,
+        "basePrice": 6000,
+        "damage": {
+            "dice": 2,
+            "sides": 8
+        },
+        "baseDamageBonus": 0,
+        "requirements": [
+            {
+                "skill": "Сила",
+                "value": 20
+            },
+            {
+                "skill": "Crossbows",
+                "value": 50
+            }
+        ],
+        "bonuses": {
+            "defense": -6,
+            "reloadPenalty": -50
+        },
+        "quality": 1
+    }
+]

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Лист персонажа DnD</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="nav-indicator">
+        <div class="nav-dot active" data-screen="0"></div>
+        <div class="nav-dot" data-screen="1"></div>
+        <div class="nav-dot" data-screen="2"></div>
+    </div>
+
+    <div class="screens-container" id="screensContainer">
+        <div class="screen" id="screen-combat">
+            <div class="container">
+                <h1>Боевой экран</h1>
+                
+                <div class="combat-top-section">
+                    <div class="character-info">
+                        <div class="character-name">Имя персонажа</div>
+                        <div class="character-race">Человек</div>
+                        <div class="character-subrace">Зеленоземец</div>
+                    </div>
+                    
+                    <div class="health-panel-compact">
+                        <div class="health-row">
+                            <span class="health-label">Кровь</span>
+                            <span class="health-value" id="hp-blood">75</span>
+                        </div>
+                        <div class="health-row">
+                            <span class="health-label">Голова</span>
+                            <span class="health-value" id="hp-head">100</span>
+                        </div>
+                        <div class="health-row">
+                            <span class="health-label">Грудь</span>
+                            <span class="health-value" id="hp-chest">100</span>
+                        </div>
+                        <div class="health-row">
+                            <span class="health-label">Живот</span>
+                            <span class="health-value" id="hp-stomach">100</span>
+                        </div>
+                        <div class="health-row">
+                            <span class="health-label">Левая рука</span>
+                            <span class="health-value" id="hp-leftArm">100</span>
+                        </div>
+                        <div class="health-row">
+                            <span class="health-label">Правая рука</span>
+                            <span class="health-value" id="hp-rightArm">100</span>
+                        </div>
+                        <div class="health-row">
+                            <span class="health-label">Левая нога</span>
+                            <span class="health-value" id="hp-leftLeg">100</span>
+                        </div>
+                        <div class="health-row">
+                            <span class="health-label">Правая нога</span>
+                            <span class="health-value" id="hp-rightLeg">100</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="weapon-switcher">
+                    <button class="weapon-slot active" id="weaponSlot1">Оружие I</button>
+                    <button class="weapon-slot" id="weaponSlot2">Оружие II</button>
+                </div>
+                
+                <div class="stats-circles">
+                    <div class="stat-circle">
+                        <div class="circle-value" id="stat-hit">25</div>
+                        <div class="circle-label">Попадание</div>
+                    </div>
+                    <div class="stat-circle">
+                        <div class="circle-value" id="stat-damage">1d10</div>
+                        <div class="circle-label">Урон</div>
+                    </div>
+                    <div class="stat-circle">
+                        <div class="circle-value" id="stat-block">18</div>
+                        <div class="circle-label">Блок</div>
+                    </div>
+                    <div class="stat-circle">
+                        <div class="circle-value" id="stat-damagebonus">+0</div>
+                        <div class="circle-label">Бонус урона</div>
+                    </div>
+                    <div class="stat-circle">
+                        <div class="circle-value" id="stat-dodge">12</div>
+                        <div class="circle-label">Уворот</div>
+                    </div>
+                    <div class="stat-circle">
+                        <div class="circle-value" id="stat-speed">20</div>
+                        <div class="circle-label">Скорость</div>
+                    </div>
+                </div>
+                
+                <div class="armor-panel">
+                    <div class="armor-row">
+                        <span class="armor-label">Голова</span>
+                        <span class="armor-value" id="armor-head">0</span>
+                    </div>
+                    <div class="armor-row">
+                        <span class="armor-label">Грудь</span>
+                        <span class="armor-value" id="armor-chest">0</span>
+                    </div>
+                    <div class="armor-row">
+                        <span class="armor-label">Живот</span>
+                        <span class="armor-value" id="armor-stomach">0</span>
+                    </div>
+                    <div class="armor-row">
+                        <span class="armor-label">Левая рука</span>
+                        <span class="armor-value" id="armor-leftArm">0</span>
+                    </div>
+                    <div class="armor-row">
+                        <span class="armor-label">Правая рука</span>
+                        <span class="armor-value" id="armor-rightArm">0</span>
+                    </div>
+                    <div class="armor-row">
+                        <span class="armor-label">Левая нога</span>
+                        <span class="armor-value" id="armor-leftLeg">0</span>
+                    </div>
+                    <div class="armor-row">
+                        <span class="armor-label">Правая нога</span>
+                        <span class="armor-value" id="armor-rightLeg">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="screen" id="screen-skills">
+            <div class="container">
+                <h1>Навыки</h1>
+                <div class="qualities-section">
+                    <h2>Качества</h2>
+                    <div class="quality-item">
+                        <span class="quality-name">Сила</span>
+                        <span class="quality-value">100</span>
+                    </div>
+                    <div class="quality-item">
+                        <span class="quality-name">Крепость</span>
+                        <span class="quality-value">100</span>
+                    </div>
+                    <div class="quality-item">
+                        <span class="quality-name">Ловкость</span>
+                        <span class="quality-value">100</span>
+                    </div>
+                    <div class="quality-item">
+                        <span class="quality-name">Восприятие</span>
+                        <span class="quality-value">100</span>
+                    </div>
+                </div>
+                <div class="skills-section">
+                    <h2>Навыки</h2>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3>-Оружие-</h3>
+                            <div class="skill-item"><span class="skill-name">Катаны</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Сабли</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Рубачи</span><span class="skill-value">5</span></div>
+                            <div class="skill-item"><span class="skill-name">Тяжелое оружие</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Дробящее</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Древковое</span><span class="skill-value">100</span></div>
+                        </div>
+                        <div class="skill-category">
+                            <h3>-Бой-</h3>
+                            <div class="skill-item"><span class="skill-name">Атака</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Защита</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Уворот</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Боевые искусства</span><span class="skill-value">100</span></div>
+                            <h3>-Дальний-</h3>
+                            <div class="skill-item"><span class="skill-name">Турели</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Арбалеты</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Точная стрельба</span><span class="skill-value">100</span></div>
+                        </div>
+                        <div class="skill-category">
+                            <h3>-Воровство-</h3>
+                            <div class="skill-item"><span class="skill-name">Скрытность</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Взлом</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Воровство</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Убийство</span><span class="skill-value">100</span></div>
+                        </div>
+                        <div class="skill-category">
+                            <h3>-Атлетика-</h3>
+                            <div class="skill-item"><span class="skill-name">Атлетика</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Плавание</span><span class="skill-value">100</span></div>
+                        </div>
+                        <div class="skill-category">
+                            <h3>-Науки-</h3>
+                            <div class="skill-item"><span class="skill-name">Полевой медик</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Инженер</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Роботехника</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Наука</span><span class="skill-value">100</span></div>
+                        </div>
+                        <div class="skill-category">
+                            <h3>-Ремесло-</h3>
+                            <div class="skill-item"><span class="skill-name">Ковка оружия</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Ковка доспехов</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Ковка арбалетов</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Работа</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Фермерство</span><span class="skill-value">100</span></div>
+                            <div class="skill-item"><span class="skill-name">Готовка</span><span class="skill-value">100</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="screen" id="screen-inventory">
+            <div class="container">
+                <h1>Инвентарь</h1>
+                <div class="equipment-panel">
+                    <h2>Экипировка</h2>
+                    <div class="equipment-grid">
+                        <div class="equip-slot equip-weapon1"><span class="equip-slot-label">Оружие I</span></div>
+                        <div class="equip-slot equip-weapon2"><span class="equip-slot-label">Оружие II</span></div>
+                        <div class="equip-slot equip-belt"><span class="equip-slot-label">Пояс</span></div>
+                        <div class="equip-slot equip-shirt"><span class="equip-slot-label">Рубашка</span></div>
+                        <div class="equip-slot equip-head"><span class="equip-slot-label">Голова</span></div>
+                        <div class="equip-slot equip-pants"><span class="equip-slot-label">Штаны</span></div>
+                        <div class="equip-slot equip-armor"><span class="equip-slot-label">Броня</span></div>
+                        <div class="equip-slot equip-boots"><span class="equip-slot-label">Обувь</span></div>
+                    </div>
+                </div>
+                <h2>Предметы</h2>
+                <div class="inventory-panel">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="action-bar" id="actionBar-combat" >
+        <div class="action-btn damage-btn">Атака</div>
+        <div class="action-btn heal-btn">Урон</div>
+    </div>
+
+    <div class="action-bar" id="actionBar-skills" style="display: none;">
+        <div class="action-btn">СИЛ</div>
+        <div class="action-btn">КРП</div>
+        <div class="action-btn">ЛОВ</div>
+        <div class="action-btn">ВСП</div>
+    </div>
+
+    <div class="action-bar" id="actionBar-inventory" style="display: none;">
+        <div class="action-btn">В инв.</div>
+        <div class="action-btn">Из инв.</div>
+        <div class="action-btn">Экип.</div>
+    </div>
+
+    <script src="js/Characteristicks.js"></script>
+    <script src="js/XPTaker.js"></script>
+    <script src="js/CombatScreen.js"></script>
+    <script src="js/inventory.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

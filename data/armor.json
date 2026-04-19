@@ -1,0 +1,347 @@
+[
+    {
+        "name": "Тряпичная бандана",
+        "type": "Одежда",
+        "slot": "head",
+        "weight": 1,
+        "basePrice": 150,
+        "protection": {
+            "head": { "coverage": 30, "resistance": 3 }
+        },
+        "requirements": [],
+        "bonuses": { "stealth": 1.10 },
+        "quality": 1
+    },
+    {
+        "name": "Кожаная рубаха",
+        "type": "Лёгкая броня",
+        "slot": "torso",
+        "weight": 4,
+        "basePrice": 800,
+        "protection": {
+            "chest": { "coverage": 100, "resistance": 10 },
+            "stomach": { "coverage": 100, "resistance": 10 },
+            "leftArm": { "coverage": 30, "resistance": 5 },
+            "rightArm": { "coverage": 30, "resistance": 5 }
+        },
+        "requirements": [],
+        "bonuses": { "stealth": 1.10 },
+        "quality": 1
+    },
+    {
+        "name": "Кольчужный доспех",
+        "type": "Средняя броня",
+        "slot": "torso",
+        "weight": 9,
+        "basePrice": 5000,
+        "protection": {
+            "chest": { "coverage": 100, "resistance": 45 },
+            "stomach": { "coverage": 100, "resistance": 45 },
+            "leftArm": { "coverage": 50, "resistance": 25 },
+            "rightArm": { "coverage": 50, "resistance": 25 }
+        },
+        "requirements": [ { "skill": "Сила", "value": 10 } ],
+        "bonuses": { "meleeDefense": -2, "stealth": 0.90, "evasion": 0.90 },
+        "quality": 1
+    },
+    {
+        "name": "Жилет наёмника",
+        "type": "Лёгкая броня",
+        "slot": "torso",
+        "weight": 6,
+        "basePrice": 3000,
+        "protection": {
+            "chest": { "coverage": 100, "resistance": 20 },
+            "stomach": { "coverage": 80, "resistance": 15 }
+        },
+        "requirements": [],
+        "bonuses": { "meleeAttack": 2, "meleeDefense": 2 },
+        "quality": 1
+    },
+    {
+        "name": "Броня Святой Рубахи",
+        "type": "Средняя броня",
+        "slot": "torso",
+        "weight": 9,
+        "basePrice": 6000,
+        "protection": {
+            "chest": { "coverage": 100, "resistance": 55 },
+            "stomach": { "coverage": 100, "resistance": 55 },
+            "leftArm": { "coverage": 40, "resistance": 30 },
+            "rightArm": { "coverage": 40, "resistance": 30 }
+        },
+        "requirements": [ { "skill": "Сила", "value": 12 } ],
+        "bonuses": { "perception": -2, "agility": 0.90, "martialArts": -5 },
+        "quality": 1
+    },
+    {
+        "name": "Обноски ассасина",
+        "type": "Лёгкая броня",
+        "slot": "torso",
+        "weight": 4,
+        "basePrice": 3500,
+        "protection": {
+            "chest": { "coverage": 80, "resistance": 15 },
+            "stomach": { "coverage": 80, "resistance": 15 },
+            "leftArm": { "coverage": 100, "resistance": 20 },
+            "rightArm": { "coverage": 100, "resistance": 20 }
+        },
+        "requirements": [],
+        "bonuses": { "martialArts": 4, "agility": 1.10 },
+        "quality": 1
+    },
+    {
+        "name": "Пыльник",
+        "type": "Лёгкая броня",
+        "slot": "torso",
+        "weight": 6,
+        "basePrice": 2800,
+        "protection": {
+            "head": { "coverage": 25, "resistance": 10 },
+            "chest": { "coverage": 100, "resistance": 20 },
+            "stomach": { "coverage": 100, "resistance": 20 },
+            "leftArm": { "coverage": 90, "resistance": 10 },
+            "rightArm": { "coverage": 90, "resistance": 10 }
+        },
+        "requirements": [],
+        "bonuses": { "perception": 2, "stealth": 1.10, "evasion": 1.10, "acidResistance": 0.80, "fireResistance": 0.80 },
+        "quality": 1
+    },
+    {
+        "name": "Наёмнический кожаный доспех",
+        "type": "Средняя броня",
+        "slot": "torso",
+        "weight": 9,
+        "basePrice": 5500,
+        "protection": {
+            "chest": { "coverage": 100, "resistance": 40 },
+            "stomach": { "coverage": 80, "resistance": 30 },
+            "leftArm": { "coverage": 60, "resistance": 20 },
+            "rightArm": { "coverage": 60, "resistance": 20 }
+        },
+        "requirements": [ { "skill": "Сила", "value": 10 } ],
+        "bonuses": { "meleeAttack": -2, "meleeDefense": -2, "agility": 0.90 },
+        "quality": 1
+    },
+    {
+        "name": "Воронёная кольчуга",
+        "type": "Средняя броня",
+        "slot": "body",
+        "weight": 4,
+        "basePrice": 8500,
+        "protection": {
+            "chest": { "coverage": 100, "resistance": 45 },
+            "stomach": { "coverage": 100, "resistance": 45 },
+            "leftArm": { "coverage": 100, "resistance": 45 },
+            "rightArm": { "coverage": 100, "resistance": 45 }
+        },
+        "requirements": [ { "skill": "Сила", "value": 15 } ],
+        "bonuses": { "meleeDefense": -4, "stealth": 0.80, "evasion": 0.80, "martialArts": -4 },
+        "quality": 1
+    },
+    {
+        "name": "Доспех самурая",
+        "type": "Тяжёлая броня",
+        "slot": "torso",
+        "weight": 12,
+        "basePrice": 12000,
+        "protection": {
+            "chest": { "coverage": 100, "resistance": 70 },
+            "stomach": { "coverage": 100, "resistance": 65 },
+            "leftArm": { "coverage": 85, "resistance": 60 },
+            "rightArm": { "coverage": 85, "resistance": 60 },
+            "leftLeg": { "coverage": 50, "resistance": 40 },
+            "rightLeg": { "coverage": 50, "resistance": 40 }
+        },
+        "requirements": [ { "skill": "Сила", "value": 20 } ],
+        "bonuses": { "meleeAttack": -5, "meleeDefense": -5, "agility": 0.80, "evasion": 0.70, "martialArts": -10 },
+        "quality": 1
+    },
+    {
+        "name": "Штаны ниндзя",
+        "type": "Одежда",
+        "slot": "legs",
+        "weight": 4,
+        "basePrice": 400,
+        "protection": {
+            "leftLeg": { "coverage": 100, "resistance": 5 },
+            "rightLeg": { "coverage": 100, "resistance": 5 }
+        },
+        "requirements": [],
+        "bonuses": { "stealth": 1.10 },
+        "quality": 1
+    },
+    {
+        "name": "Бронированная юбка-шаровары",
+        "type": "Лёгкая броня",
+        "slot": "legs",
+        "weight": 4,
+        "basePrice": 1200,
+        "protection": {
+            "stomach": { "coverage": 50, "resistance": 15 },
+            "leftLeg": { "coverage": 100, "resistance": 25 },
+            "rightLeg": { "coverage": 100, "resistance": 25 }
+        },
+        "requirements": [],
+        "bonuses": {},
+        "quality": 1
+    },
+    {
+        "name": "Поножи самурая",
+        "type": "Тяжёлая броня",
+        "slot": "legs",
+        "weight": 6,
+        "basePrice": 7000,
+        "protection": {
+            "leftLeg": { "coverage": 100, "resistance": 70 },
+            "rightLeg": { "coverage": 100, "resistance": 70 }
+        },
+        "requirements": [ { "skill": "Сила", "value": 15 } ],
+        "bonuses": { "athletics": 0.85, "evasion": 0.70, "martialArts": -5 },
+        "quality": 1
+    },
+    {
+        "name": "Шлем самурая",
+        "type": "Тяжёлая броня",
+        "slot": "head",
+        "weight": 4,
+        "basePrice": 5500,
+        "protection": {
+            "head": { "coverage": 100, "resistance": 80 }
+        },
+        "requirements": [ { "skill": "Сила", "value": 5 } ],
+        "bonuses": { "perception": -4, "meleeAttack": -5, "meleeDefense": -3, "sandstormResistance": 1.00 },
+        "quality": 1
+    },
+    {
+        "name": "Шлем из ведра",
+        "type": "Средняя броня",
+        "slot": "head",
+        "weight": 4,
+        "basePrice": 2800,
+        "protection": {
+            "head": { "coverage": 95, "resistance": 55 }
+        },
+        "requirements": [],
+        "bonuses": { "perception": -6, "sandstormResistance": 0.50 },
+        "quality": 1
+    },
+    {
+        "name": "Шляпа из ротанга",
+        "type": "Лёгкая броня",
+        "slot": "head",
+        "weight": 2,
+        "basePrice": 600,
+        "protection": {
+            "head": { "coverage": 80, "resistance": 10 }
+        },
+        "requirements": [],
+        "bonuses": { "perception": 2, "sandstormResistance": 0.40, "acidResistance": 0.20 },
+        "quality": 1
+    },
+    {
+        "name": "Деревянные сандалии",
+        "type": "Одежда",
+        "slot": "feet",
+        "weight": 1,
+        "basePrice": 150,
+        "protection": {},
+        "requirements": [],
+        "bonuses": { "athletics": 1.10, "martialArts": 2 },
+        "quality": 1
+    },
+    {
+        "name": "Длинные пластинчатые сапоги",
+        "type": "Средняя броня",
+        "slot": "feet",
+        "weight": 2,
+        "basePrice": 1800,
+        "protection": {
+            "leftLeg": { "coverage": 80, "resistance": 40 },
+            "rightLeg": { "coverage": 80, "resistance": 40 }
+        },
+        "requirements": [],
+        "bonuses": { "stealth": 0.80, "evasion": 0.95 },
+        "quality": 1
+    },
+    {
+        "name": "Кожаный жилет",
+        "type": "Лёгкая броня",
+        "slot": "torso",
+        "weight": 4,
+        "basePrice": 1800,
+        "protection": {
+            "chest": { "coverage": 80, "resistance": 15 },
+            "stomach": { "coverage": 80, "resistance": 15 }
+        },
+        "requirements": [],
+        "bonuses": { "stealth": 1.10, "martialArts": 1 },
+        "quality": 1
+    },
+    {
+        "name": "Железные лохмотья",
+        "type": "Средняя броня",
+        "slot": "torso",
+        "weight": 9,
+        "basePrice": 3800,
+        "protection": {
+            "chest": { "coverage": 100, "resistance": 35 },
+            "stomach": { "coverage": 100, "resistance": 35 },
+            "leftArm": { "coverage": 40, "resistance": 20 },
+            "rightArm": { "coverage": 40, "resistance": 20 }
+        },
+        "requirements": [ { "skill": "Сила", "value": 10 } ],
+        "bonuses": { "meleeAttack": -2, "meleeDefense": -2, "agility": 0.95 },
+        "quality": 1
+    },
+    {
+        "name": "Броня краба",
+        "type": "Тяжёлая броня",
+        "slot": "torso",
+        "weight": 16,
+        "basePrice": 10000,
+        "protection": {
+            "chest": { "coverage": 100, "resistance": 75 },
+            "stomach": { "coverage": 100, "resistance": 75 },
+            "leftArm": { "coverage": 100, "resistance": 75 },
+            "rightArm": { "coverage": 100, "resistance": 75 },
+            "leftLeg": { "coverage": 50, "resistance": 40 },
+            "rightLeg": { "coverage": 50, "resistance": 40 }
+        },
+        "requirements": [ { "skill": "Сила", "value": 25 } ],
+        "bonuses": { "meleeAttack": -10, "meleeDefense": -10, "agility": 0.50, "evasion": 0.50, "martialArts": -20 },
+        "quality": 1
+    },
+    {
+        "name": "Тёмная кожаная рубаха",
+        "type": "Лёгкая броня",
+        "slot": "body",
+        "weight": 4,
+        "basePrice": 1800,
+        "protection": {
+            "chest": { "coverage": 100, "resistance": 10 },
+            "stomach": { "coverage": 100, "resistance": 10 },
+            "leftArm": { "coverage": 30, "resistance": 5 },
+            "rightArm": { "coverage": 30, "resistance": 5 }
+        },
+        "requirements": [],
+        "bonuses": { "stealth": 1.20, "evasion": 1.05 },
+        "quality": 1
+    },
+    {
+        "name": "Чёрная цепная рубаха",
+        "type": "Средняя броня",
+        "slot": "body",
+        "weight": 4,
+        "basePrice": 11427,
+        "protection": {
+            "chest": { "coverage": 100, "resistance": 45 },
+            "stomach": { "coverage": 100, "resistance": 45 },
+            "leftArm": { "coverage": 50, "resistance": 25 },
+            "rightArm": { "coverage": 50, "resistance": 25 }
+        },
+        "requirements": [ { "skill": "Сила", "value": 12 } ],
+        "bonuses": { "meleeDefense": -2, "stealth": 0.80, "evasion": 0.90 },
+        "quality": 1
+    }
+]
